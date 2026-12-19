@@ -52,7 +52,15 @@ data/
 Dockerfile docker-compose.yml pyproject.toml uv.lock alembic.ini
 ```
 
-## Технологии
+## Built With
+
+- [![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+- [![FastAPI](https://img.shields.io/badge/FastAPI-006B5F?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+- [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+- [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-8A242B?style=for-the-badge&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)
+- [![Alembic](https://img.shields.io/badge/Alembic-475569?style=for-the-badge)](https://alembic.sqlalchemy.org/)
+- [![Jinja](https://img.shields.io/badge/Jinja-972323?style=for-the-badge&logo=jinja&logoColor=white)](https://jinja.palletsprojects.com/)
+- [![Docker](https://img.shields.io/badge/Docker-126DA8?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
 - `Python 3.12`
 - `FastAPI`
